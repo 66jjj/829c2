@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>飞机大战 - 小游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="score-board">
+                <span>得分: <span id="score">0</span></span>
+                <span>生命: <span id="lives">❤❤❤</span></span>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        
+        <div class="game-overlay" id="startScreen">
+            <h1>✈️ 飞机大战</h1>
+            <p>使用方向键或鼠标移动飞机</p>
+            <p>空格键或点击发射子弹</p>
+            <button id="startBtn" class="game-btn">开始游戏</button>
+        </div>
+        
+        <div class="game-overlay hidden" id="gameOverScreen">
+            <h1>游戏结束</h1>
+            <p>最终得分: <span id="finalScore">0</span></p>
+            <button id="restartBtn" class="game-btn">重新开始</button>
+        </div>
+        
+        <div class="controls-hint">
+            <p>🎮 方向键移动 | 空格射击 | P键暂停</p>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>
